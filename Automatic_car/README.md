@@ -3,32 +3,53 @@ The connected code is for a automatic car, connect all of the components and the
 
 # components
 Arduino Uno R3 board (1x)
+
 Breadboard (1x)
+
 L9110 motor driver module (1x)
+
 TT Motors (2x)
+
 9V battery (1x)
+
 Battery clip (1x)
+
 Ultrasonic module (1x)
+
 Acrylic car chassis board (1x)
+
 Wheels (2x, for the TT motors)
+
 Universal wheel (1x, caster wheel)
+
 Velcro strips (for securing the 9V battery)
+
 6 male to female jumper wires
+
 6 male to male jumper wires
 
 Standoffs, Screws & Nuts:
+
 Standoffs:
+
 M3×24mm standoffs 
+
 M3×12mm standoffs
+
 M2.5×11mm standoffs 
 
 Screws:
+
 M3×6mm screws
+
 M3×12mm screws 
+
 M3×30mm screws 
+
 M2.5×6mm screws 
 
 Nuts:
+
 M3 nuts 
 
 # connections
