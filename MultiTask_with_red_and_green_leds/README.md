@@ -3,8 +3,11 @@ the code is supposed to make two LEDs work together, make them blink without the
 
 # components
 led (x2)
+
 arduino (x1)
+
 male to male jumper wires(x4)
+
 220 Ω resistors (x2)
 
 # connections
