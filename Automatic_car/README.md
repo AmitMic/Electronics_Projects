@@ -33,17 +33,31 @@ M3 nuts
 
 # connections
 Arduino 5V to Breadboard + rail (Male-to-Male)
+
 Arduino GND to Breadboard - rail (Male-to-Male)
+
 L9110 VCC to Breadboard + rail (Male-to-Female)
+
 L9110 GND to Breadboard - rail (Male-to-Female)
+
 L9110 A-1B to Arduino Pin 5 (Male-to-Female)
+
 L9110 A-1A to Arduino Pin 6 (Male-to-Female)
+
 L9110 B-1B to Arduino Pin 9 (Male-to-Female)
+
 L9110 B-1A to Arduino Pin 10 (Male-to-Female)
+
 Right TT Motor to L9110 MOTOR A screw terminals (Direct motor wires)
+
 Left TT Motor to L9110 MOTOR B screw terminals (Direct motor wires)
+
 Ultrasonic VCC to Breadboard + rail (Male-to-Male)
+
 Ultrasonic GND to Breadboard - rail (Male-to-Male)
+
 Ultrasonic TRIG to Arduino Pin 12 (Male-to-Male)
+
 Ultrasonic ECHO to Arduino Pin 13 (Male-to-Male)
+
 9V Battery and Clip to Arduino barrel power jack (Direct plug)
