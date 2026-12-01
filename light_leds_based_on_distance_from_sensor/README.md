@@ -1,5 +1,5 @@
 # description
-
+Using the ultrasonic sensor LED's are lighting up as the sensor gets to a certain distance from objects, the closer the object is to the sensor more LEDs light up.
 
 # components
 Arduino Uno (1x)
