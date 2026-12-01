@@ -1,5 +1,5 @@
 # description
-
+A fun project I made that uses a 7 segment display and a passive buzzer, its a countdown from 9 to 0 and as the count gets closer to 0 the beeps get faster.
 
 # components
 Arduino Uno (1x)
