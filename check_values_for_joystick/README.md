@@ -1,5 +1,5 @@
 # description
-
+A very simple code to check the value of the joystick connected, you can use it as a base for any other projects involving joysticks.
 
 # components
 Arduino Uno (1x)
