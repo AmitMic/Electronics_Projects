@@ -1,6 +1,8 @@
 # description
 this is a fun project I made where you take an ac remote(or anything that projects infrared) and it can turn LEDs on and, if you want to use this code you need to firstly check the infrared hexes(hexadecimal code) your remote projects and change the code to fit it, simply change the codes part in the code(where I added a comment saying codes).   
 
+Library needed: IRremote by Armin Joachimsmeyer (version 4.x). Install it in the Arduino IDE: Sketch > Include Library > Manage Libraries, search for "IRremote" and click Install.
+
 # components
 Arduino Uno (1x)
 
@@ -15,8 +17,6 @@ LEDs: blue, green, red, yellow (1x each)
 220 ohm resistors (4x)
 
 Jumper wires (male to male)
-
-Software: the IRremote library (install it from the Arduino IDE Library Manager)
 
 # connections
 IR receiver:
