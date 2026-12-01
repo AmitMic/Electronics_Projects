@@ -8,6 +8,7 @@ const int GreenPin  = 6;
 const int RedPin    = 5;
 const int YellowPin = 3;
 
+//Codes
 const uint32_t CODE_BLUE   = 0x5E7E4778;
 const uint32_t CODE_GREEN  = 0x847175DC;
 const uint32_t CODE_RED    = 0x419B28D8;
